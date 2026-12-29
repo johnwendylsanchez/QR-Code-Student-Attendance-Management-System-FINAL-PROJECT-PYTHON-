@@ -88,5 +88,5 @@ Created automatically on first run. For local testing only; change the password 
 | `/scan_qr/<idno>` | GET | Record attendance and go to logs |
 | `/check?idno=<idno>` | GET | Record attendance and show confirmation |
 
-https://github.com/user-attachments/assets/e93da988-f109-4d96-abdf-d881bf2420e9
+
 
