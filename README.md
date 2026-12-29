@@ -1,3 +1,4 @@
+https://github.com/user-attachments/assets/e93da988-f109-4d96-abdf-d881bf2420e9
 # QR Code Student Attendance & Management System
 
 A web-based system for managing students and tracking attendance, built with Python (Flask) and SQLite. Administrators can manage student profiles, capture or upload photos, and record daily attendance by scanning QR codes.
